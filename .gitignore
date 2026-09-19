@@ -1,0 +1,9 @@
+/.phpunit.cache
+/.idea
+/.vscode
+/.env
+/vendor
+/storage/*.key
+/storage/logs/*.log
+/bootstrap/cache/*.php
+.DS_Store
