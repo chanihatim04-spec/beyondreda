@@ -3,6 +3,7 @@
 /.vscode
 /.env
 /vendor
+/storage/framework
 /storage/*.key
 /storage/logs/*.log
 /bootstrap/cache/*.php
