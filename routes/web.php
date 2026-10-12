@@ -6,7 +6,8 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PageController::class, 'home'])->name('home');
 Route::get('/abonnement', [PageController::class, 'pricing'])->name('pricing');
-Route::get('/iptv-installeren', [PageController::class, 'installation'])->name('installation');
+Route::get('/installation', [PageController::class, 'installation'])->name('installation');
+Route::redirect('/iptv-installeren', '/installation', 301);
 Route::get('/blog', [PageController::class, 'blog'])->name('blog');
 Route::get('/blog/{slug}', [PageController::class, 'article'])->name('blog.show');
 Route::get('/kontaktieren', [PageController::class, 'contact'])->name('contact');

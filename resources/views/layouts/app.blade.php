@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#ff7900">
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/beyond-reda-icon.svg') }}">
-    <meta name="description" content="@yield('description', 'Beyond Reda Maroc — TV en direct, sport, films et séries sur tous vos appareils.')">
-    <title>@yield('title', 'Beyond Reda Maroc')</title>
+    <meta name="description" content="@yield('description', 'Beyond Reda — TV en direct, sport, films et séries sur tous vos appareils.')">
+    <title>@yield('title', 'Beyond Reda')</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">

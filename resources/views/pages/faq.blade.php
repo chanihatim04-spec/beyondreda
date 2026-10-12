@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Questions fréquentes | Beyond Reda Maroc')
+@section('title', 'Questions fréquentes | Beyond Reda')
 @section('content')
     <section class="inner-hero faq-hero">
         <div class="container"><span class="eyebrow">Support Beyond Reda</span>

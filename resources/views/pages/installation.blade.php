@@ -3,132 +3,90 @@
 @section('content')
     <section class="inner-hero installation-hero">
         <div class="container"><span class="eyebrow">🛠 Guide d'installation Beyond Reda</span>
-            <h1>Installer Beyond Reda :<br><em>simple et rapide</em></h1>
-            <p>Installez facilement Beyond Reda Maroc sur Smart TV, Android TV, Fire Stick, MAG Box, iPhone, iPad, PC
-                Windows et VLC.</p>
+            <h1>Installer Beyond Reda :<br><em>HOT Player ou IBO Player Pro</em></h1>
+            <p>Beyond Reda fonctionne avec deux applications : <strong>HOT Player</strong> et <strong>IBO Player Pro</strong>.
+                Installez l’une des deux sur votre Smart TV, Android TV ou Fire Stick, envoyez-nous l’adresse MAC affichée et
+                nous activons votre abonnement. Sur iPhone et iPad, utilisez Smarters Player Lite.</p>
             <div class="filter-pills" data-install-filters><button class="active" data-filter="all">Tout</button><button
                     data-filter="smart-tv">Smart TV</button><button data-filter="android">Android</button><button
-                    data-filter="fire-stick">Fire Stick</button><button data-filter="mag">MAG Box</button><button
-                    data-filter="ios">iOS</button><button data-filter="windows">Windows</button><button
-                    data-filter="vlc">VLC</button></div>
+                    data-filter="fire-stick">Fire Stick</button><button data-filter="ios">iPhone / iPad</button></div>
         </div>
     </section>
     <nav class="installation-tabs">
         <div class="container">
-            @foreach ([['smart-tv', 'Smart TV'], ['android', 'Android TV'], ['fire-stick', 'Fire Stick'], ['mag', 'MAG Box'], ['ios', 'iPhone/iPad'], ['windows', 'Windows'], ['vlc', 'VLC']] as [$id, $name])
+            @foreach ([['smart-tv', 'Smart TV'], ['android', 'Android TV'], ['fire-stick', 'Fire Stick'], ['ios', 'iPhone / iPad']] as [$id, $name])
                 <a href="#{{ $id }}">{{ $name }}</a>
             @endforeach
         </div>
     </nav>
     <section class="section installation-content">
         <div class="container narrow-wide">
+            <div class="install-apps">
+                @foreach ([['HOT Player', 'Application simple et rapide, idéale pour les Smart TV et les box Android.'], ['IBO Player Pro', 'Interface moderne avec chaînes, films et séries bien organisés.']] as [$appName, $appText])
+                    <article class="guide-card">
+                        <h3>{{ $appName }} <small>Recommandé</small></h3>
+                        <p>{{ $appText }}</p>
+                    </article>
+                @endforeach
+            </div>
             @php
+                $activation = [
+                    'Ouvrez l’application : l’écran d’accueil affiche votre adresse MAC et votre Device Key.',
+                    'Prenez une photo de cet écran et envoyez-la-nous via WhatsApp.',
+                    'Nous activons votre application et ajoutons votre playlist Beyond Reda.',
+                    'Fermez puis rouvrez l’application : vos chaînes, films et séries apparaissent.',
+                ];
                 $guides = [
                     [
                         'smart-tv',
                         '▣',
                         'Smart TV Samsung / LG',
-                        'Installer Beyond Reda Maroc sur votre Smart TV',
-                        'IPTV Smarters Pro',
-                        [
-                            'Ouvrez l’App Store sur votre Smart TV.',
-                            'Recherchez IPTV Smarters Pro ou Smarters Player Lite.',
-                            'Installez l’application et ouvrez-la.',
-                            'Choisissez Login with Xtream Codes API.',
-                            'Saisissez les informations que vous recevez via WhatsApp.',
-                            'Cliquez sur Add User et commencez à regarder.',
-                        ],
+                        'Installer Beyond Reda sur votre Smart TV',
+                        array_merge([
+                            'Ouvrez la boutique d’applications de votre TV (Samsung Apps ou LG Content Store).',
+                            'Recherchez HOT Player ou IBO Player Pro, puis installez l’application.',
+                        ], $activation),
                     ],
                     [
                         'android',
                         '◉',
                         'Android TV / Android Box',
-                        'Sony, Philips, Xiaomi Mi Box, Nvidia Shield et smartphone Android',
-                        'IPTV Smarters Pro',
-                        [
+                        'Sony, Philips, TCL, Xiaomi Mi Box, Nvidia Shield et smartphone Android',
+                        array_merge([
                             'Ouvrez le Google Play Store.',
-                            'Recherchez IPTV Smarters Pro.',
-                            'Installez et ouvrez l’application.',
-                            'Sélectionnez Login with Xtream Codes API.',
-                            'Saisissez vos informations Beyond Reda.',
-                            'Cliquez sur Add User et commencez à regarder la TV en direct.',
-                        ],
+                            'Recherchez HOT Player ou IBO Player Pro, puis installez l’application.',
+                        ], $activation),
                     ],
                     [
                         'fire-stick',
                         '▰',
                         'Amazon Fire Stick',
-                        'Installation avec l’application Downloader',
-                        'Downloader + Smarters',
-                        [
-                            'Allez dans Settings → My Fire TV → Developer Options.',
-                            'Activez Apps from Unknown Sources.',
-                            'Installez et ouvrez l’application Downloader.',
-                            'Installez IPTV Smarters via le lien APK fourni.',
-                            'Choisissez Xtream Codes API et saisissez vos informations.',
-                        ],
-                    ],
-                    [
-                        'mag',
-                        '▤',
-                        'MAG Box / Formuler',
-                        'Configurer l’URL du portail',
-                        'Configuration du portail',
-                        [
-                            'Connectez votre box au téléviseur et à Internet.',
-                            'Allez dans Settings → System Settings → Servers.',
-                            'Sélectionnez Portals.',
-                            'Dans Portal 1 URL, saisissez votre URL de portail.',
-                            'Enregistrez puis redémarrez la box.',
-                            'Envoyez votre adresse MAC via WhatsApp pour l’activation.',
-                        ],
+                        'Installation sur Fire TV Stick',
+                        array_merge([
+                            'Recherchez HOT Player ou IBO Player Pro dans l’Amazon Appstore et installez l’application.',
+                            'Si elle n’apparaît pas, contactez-nous sur WhatsApp : nous vous guidons pour l’installer avec Downloader.',
+                        ], $activation),
                     ],
                     [
                         'ios',
                         '●',
                         'iPhone / iPad',
                         'Regarder Beyond Reda sur iOS',
-                        'IPTV Smarters Pro',
                         [
                             'Ouvrez l’App Store.',
-                            'Recherchez IPTV Smarters Pro.',
-                            'Installez et ouvrez l’application.',
-                            'Appuyez sur Add New User.',
+                            'Recherchez Smarters Player Lite, puis installez l’application.',
+                            'Ouvrez l’application et appuyez sur Add New User.',
                             'Choisissez Login with Xtream Codes API.',
-                            'Saisissez vos informations Beyond Reda.',
+                            'Saisissez les informations que vous recevez via WhatsApp.',
+                            'Appuyez sur Add User et commencez à regarder.',
                         ],
-                    ],
-                    [
-                        'windows',
-                        '▱',
-                        'PC Windows / Ordinateur portable',
-                        'Utiliser Beyond Reda sur ordinateur',
-                        'IPTV Smarters pour Windows',
-                        [
-                            'Téléchargez IPTV Smarters pour Windows.',
-                            'Installez et ouvrez le programme.',
-                            'Cliquez sur Add New User.',
-                            'Choisissez Xtream Codes API.',
-                            'Saisissez votre serveur, nom d’utilisateur et mot de passe.',
-                        ],
-                    ],
-                    [
-                        'vlc',
-                        '▶',
-                        'VLC Media Player',
-                        'Utiliser une playlist M3U',
-                        'Installation VLC',
-                        [
-                            'Installez VLC Media Player.',
-                            'Allez dans Media → Open Network Stream.',
-                            'Collez votre URL M3U.',
-                            'Cliquez sur Play.',
-                            'Ouvrez View → Playlist pour afficher toutes les chaînes.',
-                        ],
+                        'Smarters Player Lite',
                     ],
                 ];
             @endphp
-            @foreach ($guides as [$id, $icon, $title, $subtitle, $app, $steps])
+            @foreach ($guides as $guide)
+                @php([$id, $icon, $title, $subtitle, $steps] = $guide)
+                @php($app = $guide[5] ?? null)
                 <article class="install-guide" id="{{ $id }}" data-install-guide="{{ $id }}">
                     <header><span>{{ $icon }}</span>
                         <div>
@@ -137,16 +95,20 @@
                         </div>
                     </header>
                     <div class="guide-card">
-                        <h3>{{ $app }} <small>Recommandé</small></h3>
+                        <h3>{{ $app ?? 'HOT Player ou IBO Player Pro' }} <small>Recommandé</small></h3>
                         <ol>
                             @foreach ($steps as $step)
                                 <li>{{ $step }}</li>
                             @endforeach
                         </ol>
-                        @if ($id === 'smart-tv')
+                        @if ($app)
                             <div class="credentials"><span><b>Nom</b> Beyond Reda</span><span><b>Nom d’utilisateur</b> Votre
                                     nom d’utilisateur</span><span><b>Mot de passe</b> Votre mot de passe</span><span><b>URL
                                         du serveur</b> Votre lien serveur</span></div>
+                        @else
+                            <div class="credentials"><span><b>Application</b> HOT Player ou IBO Player Pro</span><span><b>Adresse
+                                        MAC</b> Affichée dans l’application</span><span><b>Device Key</b> Affichée dans
+                                    l’application</span><span><b>À envoyer</b> Par WhatsApp</span></div>
                         @endif
                     </div>
                 </article>
@@ -159,7 +121,7 @@
                 <h2>Notre équipe support vous accompagne étape par étape</h2>
                 <p>Une assistance personnalisée pour l'installation, l'activation et la configuration sur tous vos
                     appareils.</p>
-            </div><a class="btn btn-primary" href="{{ config('services.beyondreda.whatsapp') }}">Support WhatsApp</a>
+            </div><a class="btn btn-primary" href="{{ \App\Support\WhatsApp::link("Bonjour Beyond Reda 👋\nJ'ai besoin d'aide pour installer mon abonnement.") }}" target="_blank" rel="noopener">Support WhatsApp</a>
         </div>
     </section>
     <section class="section world-section">

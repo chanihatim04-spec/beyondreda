@@ -1,7 +1,3 @@
-<div class="promo-bar"> 
-    <span>🔥 Offre temporaire Beyond Reda Maroc actuellement active</span> 
-    <span>⏰ L'offre se termine bientôt : <strong data-countdown="daily">23:14:43</strong></span> 
-</div> 
 <header class="site-header" data-header> 
     <div class="container nav-wrap"> 
         <a href="{{ route('home') }}" class="brand" aria-label="Accueil Beyond Reda"> 
@@ -16,7 +12,7 @@
         </nav> 
         <div class="nav-actions"> 
             <a class="btn btn-outline hide-tablet" href="{{ route('pricing') }}">Forfaits</a> 
-            <a class="btn btn-primary hide-mobile" href="{{ config('services.beyondreda.whatsapp') }}" target="_blank" rel="noopener">Commander via WhatsApp</a> 
+            <a class="btn btn-primary hide-mobile" href="{{ \App\Support\WhatsApp::link("Bonjour Beyond Reda 👋\nJe souhaite commander un abonnement 12 mois (Normal 299 DH ou Premium 399 DH).") }}" target="_blank" rel="noopener">Commander via WhatsApp</a> 
             <button class="menu-toggle" type="button" data-menu-toggle aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button> 
         </div> 
     </div> 

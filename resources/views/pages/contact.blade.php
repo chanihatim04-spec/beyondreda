@@ -37,6 +37,8 @@
                         <div><small>WhatsApp</small><b>Démarrer une conversation</b></div>
                     </a><a href="mailto:{{ config('services.beyondreda.email') }}"><span>✉</span>
                         <div><small>E-mail</small><b>{{ config('services.beyondreda.email') }}</b></div>
+                    </a><a href="{{ config('services.beyondreda.instagram') }}" target="_blank" rel="noopener"><span><i class="fab fa-instagram"></i></span>
+                        <div><small>Instagram</small><b>@beyondreda</b></div>
                     </a>
                     <div><span>◷</span>
                         <div><small>Disponibilité</small><b>24 heures sur 24, 7 jours sur 7</b></div>

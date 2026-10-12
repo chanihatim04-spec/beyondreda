@@ -15,16 +15,16 @@
         <ul>
             <li>Un abonnement Beyond Reda actif</li>
             <li>Votre nom d'utilisateur, votre mot de passe et l'URL du serveur</li>
-            <li>Un appareil compatible et une application IPTV à jour</li>
+            <li>Un appareil compatible et une application TV à jour</li>
             <li>Une connexion Internet stable</li>
         </ul>
         <h2>Commencer étape par étape</h2>
-        <p>Installez l'application recommandée depuis la boutique d'applications officielle de votre appareil. Choisissez ensuite la connexion avec Xtream Codes, saisissez vos identifiants et laissez l'application charger le contenu. Ajoutez ensuite vos chaînes préférées afin de les retrouver rapidement.</p>
+        <p>Installez HOT Player ou IBO Player Pro depuis la boutique d'applications officielle de votre appareil. Ouvrez l'application, envoyez-nous via WhatsApp l'adresse MAC et la Device Key affichées, puis redémarrez l'application une fois l'activation faite. Ajoutez ensuite vos chaînes préférées afin de les retrouver rapidement.</p>
         <div class="article-callout"><b>Besoin d'aide ?</b>
-            <p>Notre équipe vous accompagne via WhatsApp pour choisir la bonne application et les réglages adaptés à votre appareil.</p><a class="btn btn-primary" href="{{ config('services.beyondreda.whatsapp') }}">Demander de l'aide à l'installation</a>
+            <p>Notre équipe vous accompagne via WhatsApp pour choisir la bonne application et les réglages adaptés à votre appareil.</p><a class="btn btn-primary" href="{{ \App\Support\WhatsApp::link("Bonjour Beyond Reda 👋\nJ'ai besoin d'aide pour installer mon abonnement.") }}" target="_blank" rel="noopener">Demander de l'aide à l'installation</a>
         </div>
         <h2>Éviter les problèmes</h2>
-        <p>Privilégiez une connexion par câble réseau ou un signal Wi-Fi 5 GHz puissant. Fermez les applications inutilisées, redémarrez votre routeur en cas de problème de connexion et maintenez l'application IPTV à jour.</p>
+        <p>Privilégiez une connexion par câble réseau ou un signal Wi-Fi 5 GHz puissant. Fermez les applications inutilisées, redémarrez votre routeur en cas de problème de connexion et maintenez l'application à jour.</p>
     </div>
 </article>
 @endsection

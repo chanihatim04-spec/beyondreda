@@ -4,7 +4,7 @@
         <div>
             <div class="editorial-brand"><b>BR</b><span>Beyond Reda<small>Centre Blog</small></span></div><span
                 class="eyebrow">● Regardez vos contenus plus intelligemment avec Beyond Reda</span>
-            <h1>Découvrez les meilleurs conseils <em>Beyond Reda</em> pour la Maroc</h1>
+            <h1>Découvrez les meilleurs conseils <em>Beyond Reda</em></h1>
             <p>Découvrez des articles pratiques sur l'installation, les Smart TV, Fire Stick, les applications, les
                 listes de chaînes et le streaming stable.</p>
         </div>
@@ -22,7 +22,7 @@
                 placeholder="Rechercher une installation, Smart TV, conseils Beyond Reda..." data-blog-search><button
                 type="button">Tout</button></div>
         <div class="blog-heading">
-            <h2>Derniers articles Beyond Reda</h2><span>Base de connaissances & actualités Beyond Reda Maroc</span>
+            <h2>Derniers articles Beyond Reda</h2><span>Base de connaissances & actualités Beyond Reda</span>
         </div>
         <div class="article-grid" data-article-grid>
             @foreach ($articles as $article)
