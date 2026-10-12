@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    container_name: beyond-reda
+    ports:
+      - "8000:80"
+    env_file: .env
+    restart: unless-stopped

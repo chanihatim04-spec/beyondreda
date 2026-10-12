@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Page introuvable | IPTV SHINJI')
+@section('title', 'Page introuvable | Beyond Reda')
 @section('content')
 <section class="error-page">
     <div class="container"><span>404</span>

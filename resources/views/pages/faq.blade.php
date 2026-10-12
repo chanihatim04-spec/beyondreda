@@ -1,11 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Questions fréquentes | IPTV SHINJI Maroc')
+@section('title', 'Questions fréquentes | Beyond Reda Maroc')
 @section('content')
     <section class="inner-hero faq-hero">
-        <div class="container"><span class="eyebrow">Support IPTV SHINJI</span>
+        <div class="container"><span class="eyebrow">Support Beyond Reda</span>
             <h1>Questions fréquentes<br><em>clairement expliquées</em></h1>
             <p>Tout sur les abonnements, les appareils, l'installation, l'activation et l'assistance au même endroit.</p><a
-                class="btn btn-primary" href="{{ config('services.SHINJI.whatsapp') }}">Demander via WhatsApp</a>
+                class="btn btn-primary" href="{{ config('services.beyondreda.whatsapp') }}">Demander via WhatsApp</a>
         </div>
     </section>
     <section class="section faq-section">

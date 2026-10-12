@@ -1,7 +1,7 @@
 @props(['limit' => null])
 @php
 $items = [
-['IPTV SHINJI fonctionne-t-il sur ma Smart TV ?', 'Oui, IPTV SHINJI fonctionne sur Samsung, LG, Sony, Android TV, Fire Stick, Apple TV, MAG, Formuler, PC, Mac, iPhone et Android.'],
+['Beyond Reda fonctionne-t-il sur ma Smart TV ?', 'Oui, Beyond Reda fonctionne sur Samsung, LG, Sony, Android TV, Fire Stick, Apple TV, MAG, Formuler, PC, Mac, iPhone et Android.'],
 ['En combien de temps vais-je recevoir mes identifiants d’activation ?', 'Vous recevez généralement vos identifiants dans les 5 à 15 minutes suivant la confirmation, directement via WhatsApp.'],
 ['Quelle application puis-je utiliser ?', 'Nous recommandons IPTV Smarters Pro, TiviMate, IBO Player ou Smart IPTV. Notre équipe vous aide à effectuer l’installation correctement.'],
 ['Bénéficiez-vous d’une assistance pour l’installation ?', 'Oui. Notre équipe d’assistance vous accompagne étape par étape via WhatsApp sur chaque appareil compatible.'],

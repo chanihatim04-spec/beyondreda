@@ -1,10 +1,10 @@
-@extends('layouts.app') @section('title', 'Blog IPTV SHINJI – Conseils, Guides & Dernières actualités') @section('content')
+@extends('layouts.app') @section('title', 'Blog Beyond Reda – Conseils, Guides & Dernières actualités') @section('content')
 <section class="editorial-hero blog-hero">
     <div class="container">
         <div>
-            <div class="editorial-brand"><b>FR</b><span>IPTV SHINJI<small>Centre Blog</small></span></div><span
-                class="eyebrow">● Regardez vos contenus plus intelligemment avec IPTV SHINJI</span>
-            <h1>Découvrez les meilleurs conseils <em>IPTV SHINJI</em> pour la Maroc</h1>
+            <div class="editorial-brand"><b>BR</b><span>Beyond Reda<small>Centre Blog</small></span></div><span
+                class="eyebrow">● Regardez vos contenus plus intelligemment avec Beyond Reda</span>
+            <h1>Découvrez les meilleurs conseils <em>Beyond Reda</em> pour la Maroc</h1>
             <p>Découvrez des articles pratiques sur l'installation, les Smart TV, Fire Stick, les applications, les
                 listes de chaînes et le streaming stable.</p>
         </div>
@@ -19,10 +19,10 @@
 <section class="blog-panel">
     <div class="container">
         <div class="search-bar"><span>⌕</span><input type="search"
-                placeholder="Rechercher une installation, Smart TV, conseils IPTV SHINJI..." data-blog-search><button
+                placeholder="Rechercher une installation, Smart TV, conseils Beyond Reda..." data-blog-search><button
                 type="button">Tout</button></div>
         <div class="blog-heading">
-            <h2>Derniers articles IPTV SHINJI</h2><span>Base de connaissances & actualités IPTV SHINJI Maroc</span>
+            <h2>Derniers articles Beyond Reda</h2><span>Base de connaissances & actualités Beyond Reda Maroc</span>
         </div>
         <div class="article-grid" data-article-grid>
             @foreach ($articles as $article)
@@ -44,7 +44,7 @@
 </section>
 <section class="section faq-section">
     <div class="container narrow">
-        <x-section-heading eyebrow="FAQ IPTV SHINJI" title="Questions fréquentes <span>sur IPTV SHINJI</span>" />
+        <x-section-heading eyebrow="FAQ Beyond Reda" title="Questions fréquentes <span>sur Beyond Reda</span>" />
         <x-faq :limit="5" />
     </div>
 </section> @endsection

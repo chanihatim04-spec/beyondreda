@@ -1,10 +1,10 @@
 @extends('layouts.app')
-@section('title', 'Installation IPTV SHINJI – Rapide, Simple & Prête en Quelques Minutes')
+@section('title', 'Installation Beyond Reda – Rapide, Simple & Prête en Quelques Minutes')
 @section('content')
     <section class="inner-hero installation-hero">
-        <div class="container"><span class="eyebrow">🛠 Guide d'installation IPTV SHINJI</span>
-            <h1>Installer IPTV SHINJI :<br><em>simple et rapide</em></h1>
-            <p>Installez facilement IPTV SHINJI Maroc sur Smart TV, Android TV, Fire Stick, MAG Box, iPhone, iPad, PC
+        <div class="container"><span class="eyebrow">🛠 Guide d'installation Beyond Reda</span>
+            <h1>Installer Beyond Reda :<br><em>simple et rapide</em></h1>
+            <p>Installez facilement Beyond Reda Maroc sur Smart TV, Android TV, Fire Stick, MAG Box, iPhone, iPad, PC
                 Windows et VLC.</p>
             <div class="filter-pills" data-install-filters><button class="active" data-filter="all">Tout</button><button
                     data-filter="smart-tv">Smart TV</button><button data-filter="android">Android</button><button
@@ -28,7 +28,7 @@
                         'smart-tv',
                         '▣',
                         'Smart TV Samsung / LG',
-                        'Installer IPTV SHINJI Maroc sur votre Smart TV',
+                        'Installer Beyond Reda Maroc sur votre Smart TV',
                         'IPTV Smarters Pro',
                         [
                             'Ouvrez l’App Store sur votre Smart TV.',
@@ -50,7 +50,7 @@
                             'Recherchez IPTV Smarters Pro.',
                             'Installez et ouvrez l’application.',
                             'Sélectionnez Login with Xtream Codes API.',
-                            'Saisissez vos informations IPTV SHINJI.',
+                            'Saisissez vos informations Beyond Reda.',
                             'Cliquez sur Add User et commencez à regarder la TV en direct.',
                         ],
                     ],
@@ -87,7 +87,7 @@
                         'ios',
                         '●',
                         'iPhone / iPad',
-                        'Regarder IPTV SHINJI sur iOS',
+                        'Regarder Beyond Reda sur iOS',
                         'IPTV Smarters Pro',
                         [
                             'Ouvrez l’App Store.',
@@ -95,14 +95,14 @@
                             'Installez et ouvrez l’application.',
                             'Appuyez sur Add New User.',
                             'Choisissez Login with Xtream Codes API.',
-                            'Saisissez vos informations IPTV SHINJI.',
+                            'Saisissez vos informations Beyond Reda.',
                         ],
                     ],
                     [
                         'windows',
                         '▱',
                         'PC Windows / Ordinateur portable',
-                        'Utiliser IPTV SHINJI sur ordinateur',
+                        'Utiliser Beyond Reda sur ordinateur',
                         'IPTV Smarters pour Windows',
                         [
                             'Téléchargez IPTV Smarters pour Windows.',
@@ -144,7 +144,7 @@
                             @endforeach
                         </ol>
                         @if ($id === 'smart-tv')
-                            <div class="credentials"><span><b>Nom</b> IPTV SHINJI</span><span><b>Nom d’utilisateur</b> Votre
+                            <div class="credentials"><span><b>Nom</b> Beyond Reda</span><span><b>Nom d’utilisateur</b> Votre
                                     nom d’utilisateur</span><span><b>Mot de passe</b> Votre mot de passe</span><span><b>URL
                                         du serveur</b> Votre lien serveur</span></div>
                         @endif
@@ -159,15 +159,15 @@
                 <h2>Notre équipe support vous accompagne étape par étape</h2>
                 <p>Une assistance personnalisée pour l'installation, l'activation et la configuration sur tous vos
                     appareils.</p>
-            </div><a class="btn btn-primary" href="{{ config('services.SHINJI.whatsapp') }}">Support WhatsApp</a>
+            </div><a class="btn btn-primary" href="{{ config('services.beyondreda.whatsapp') }}">Support WhatsApp</a>
         </div>
     </section>
     <section class="section world-section">
-        <div class="container"><x-section-heading eyebrow="IPTV SHINJI dans le monde"
+        <div class="container"><x-section-heading eyebrow="Beyond Reda dans le monde"
                 title="Des chaînes internationales pour <span>tous les téléspectateurs</span>" /><x-world-grid /></div>
     </section>
     <section class="section faq-section">
-        <div class="container narrow"><x-section-heading eyebrow="FAQ IPTV SHINJI"
-                title="Questions fréquentes <span>sur IPTV SHINJI</span>" /><x-faq /></div>
+        <div class="container narrow"><x-section-heading eyebrow="FAQ Beyond Reda"
+                title="Questions fréquentes <span>sur Beyond Reda</span>" /><x-faq /></div>
     </section>
 @endsection

@@ -1,11 +1,11 @@
 @extends('layouts.app')
-@section('title', 'IPTV SHINJI Contact – Assistance Rapide & Support Personnalisé')
+@section('title', 'Beyond Reda Contact – Assistance Rapide & Support Personnalisé')
 @section('content') <section class="editorial-hero contact-hero">
         <div class="container">
             <div>
-                <div class="editorial-brand"><b>PK</b><span>IPTV SHINJI<small>Centre de Contact</small></span></div><span
+                <div class="editorial-brand"><b>BR</b><span>Beyond Reda<small>Centre de Contact</small></span></div><span
                     class="eyebrow">● Service client 24/7</span>
-                <h1>Contactez <em>IPTV SHINJI</em></h1>
+                <h1>Contactez <em>Beyond Reda</em></h1>
                 <p>Besoin d'aide ? Notre équipe vous accompagne rapidement pour l'installation, l'activation, les
                     abonnements, les appareils et les questions techniques.</p>
             </div>
@@ -33,10 +33,10 @@
                 <h2>Comment pouvons-nous vous aider ?</h2>
                 <p>Remplissez le formulaire. Pour obtenir une réponse plus rapide, vous pouvez nous contacter directement
                     sur WhatsApp.</p>
-                <div class="contact-details"><a href="{{ config('services.SHINJI.whatsapp') }}"><span>💬</span>
+                <div class="contact-details"><a href="{{ config('services.beyondreda.whatsapp') }}"><span>💬</span>
                         <div><small>WhatsApp</small><b>Démarrer une conversation</b></div>
-                    </a><a href="mailto:{{ config('services.SHINJI.email') }}"><span>✉</span>
-                        <div><small>E-mail</small><b>{{ config('services.SHINJI.email') }}</b></div>
+                    </a><a href="mailto:{{ config('services.beyondreda.email') }}"><span>✉</span>
+                        <div><small>E-mail</small><b>{{ config('services.beyondreda.email') }}</b></div>
                     </a>
                     <div><span>◷</span>
                         <div><small>Disponibilité</small><b>24 heures sur 24, 7 jours sur 7</b></div>

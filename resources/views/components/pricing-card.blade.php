@@ -15,6 +15,6 @@
     <span class="one-time">Paiement unique</span>
     <div class="selected-device">✓ Sélectionné pour <b data-selected-device>1 appareil</b></div>
     <ul>@foreach($features as $feature)<li>{{ $feature }}</li>@endforeach</ul>
-    <a class="btn {{ $popular ? 'btn-dark' : 'btn-primary' }} btn-block" href="{{ config('services.SHINJI.whatsapp') }}" target="_blank" rel="noopener">Commander maintenant →</a>
+    <a class="btn {{ $popular ? 'btn-dark' : 'btn-primary' }} btn-block" href="{{ config('services.beyondreda.whatsapp') }}" target="_blank" rel="noopener">Commander maintenant →</a>
     <small class="safe">🔒 Commande sécurisée via WhatsApp</small>
 </article>

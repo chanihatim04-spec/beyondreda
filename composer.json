@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "app/iptv-SHINJI",
+    "name": "hatim/iptv",
     "type": "project",
-    "description": "Laravel and Blade recreation of the IPTV SHINJI marketing website.",
+    "description": "Laravel and Blade recreation of the Beyond Reda marketing website.",
     "keywords": ["laravel", "blade", "iptv", "marketing"],
     "license": "MIT",
     "require": {

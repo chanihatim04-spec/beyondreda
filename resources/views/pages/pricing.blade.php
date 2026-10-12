@@ -1,15 +1,15 @@
 @extends('layouts.app')
-@section('title', 'IPTV SHINJI – Meilleur Abonnement IPTV Maroc 2026')
+@section('title', 'Beyond Reda – Meilleur Abonnement IPTV Maroc 2026')
 @section('body-class', 'dark-page')
 @section('content')
 
     <section class="pricing-hero section-dark section">
         <div class="container">
             <div class="offer-countdown dark">
-                <div><b>🔥 Offre temporaire TV SHINJI</b><span>Profitez-en avant la fin de l’offre</span></div>
+                <div><b>🔥 Offre temporaire Beyond Reda</b><span>Profitez-en avant la fin de l’offre</span></div>
                 <div class="count-boxes" data-countdown-boxes>
                     <b>24<small>h</small></b><b>00<small>min</small></b><b>00<small>sec</small></b></div>
-            </div><x-section-heading light eyebrow="Abonnements TV SHINJI"
+            </div><x-section-heading light eyebrow="Abonnements Beyond Reda"
                 title="Choisissez votre forfait et le nombre d’<span>appareils</span>"
                 text="Sélectionnez 1, 2 ou 3 appareils. Le prix s’adapte automatiquement à votre choix." />
             <div class="pricing-grid"><x-pricing-card name="3 Mois IPTV" label="Forfait de démarrage"
@@ -48,7 +48,7 @@
                 chaînes</span><span>🎬 179.000+ VOD</span><span>💬 Support 24/7</span></div>
     </section>
     <section class="section">
-        <div class="container"><x-section-heading eyebrow="Liste des chaînes IPTV SHINJI"
+        <div class="container"><x-section-heading eyebrow="Liste des chaînes Beyond Reda"
                 title="Découvrez l’univers complet des <span>chaînes</span>"
                 text="TV en direct, sport, films, séries, documentaires et chaînes internationales sur tous vos appareils." />
             <div class="channel-table">
@@ -64,13 +64,13 @@
         </div>
     </section>
     <section class="section world-section">
-        <div class="container"><x-section-heading eyebrow="IPTV SHINJI dans le monde"
+        <div class="container"><x-section-heading eyebrow="Beyond Reda dans le monde"
                 title="Des chaînes internationales pour <span>chaque spectateur</span>"
                 text="Chaînes françaises et internationales, sport en direct, films et divertissement en haute qualité." /><x-world-grid />
         </div>
     </section>
     <section class="section faq-section">
-        <div class="container narrow"><x-section-heading eyebrow="FAQ IPTV SHINJI"
-                title="Questions fréquentes <span>sur IPTV SHINJI</span>" /><x-faq /></div>
+        <div class="container narrow"><x-section-heading eyebrow="FAQ Beyond Reda"
+                title="Questions fréquentes <span>sur Beyond Reda</span>" /><x-faq /></div>
     </section>
 @endsection
