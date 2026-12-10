@@ -13,7 +13,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends libicu-dev libz
 ENV APACHE_DOCUMENT_ROOT=/var/www/html/public
 RUN sed -ri 's!/var/www/html!${APACHE_DOCUMENT_ROOT}!g' /etc/apache2/sites-available/*.conf \
     && sed -ri 's!AllowOverride None!AllowOverride All!g' /etc/apache2/apache2.conf \
-    && printf '<Directory /var/www/html/public>\n    FallbackResource /index.php\n</Directory>\n' > /etc/apache2/conf-enabled/laravel.conf
+    && printf '<Directory /var/www/html/public>\n    FallbackResource /index.php\n</Directory>\n' > /etc/apache2/conf-enabled/laravel.conf \
+    && printf 'ServerTokens Prod\nServerSignature Off\n' > /etc/apache2/conf-enabled/hardening.conf \
+    && printf 'expose_php=Off\n' > "$PHP_INI_DIR/conf.d/zz-production.ini" \
+    && cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
 
 WORKDIR /var/www/html
 COPY --from=vendor /app /var/www/html

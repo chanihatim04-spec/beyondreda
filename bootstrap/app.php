@@ -11,7 +11,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        // Add project middleware here.
+        // Behind the Caddy reverse proxy (docker-compose.prod.yml): trust its
+        // X-Forwarded-* headers so asset() and url() generate https:// links.
+        $middleware->trustProxies(at: '*');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         // Add project exception reporting here.
