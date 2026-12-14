@@ -31,8 +31,6 @@ Supprimez les anciens enregistrements A/AAAA de `@` et `www` qui pointent ailleu
 
 Sur votre PC, dans le projet : committez les nouveaux fichiers (`docker-compose.prod.yml`, `deploy/`, `.env.production.example`, `.gitattributes`…) et poussez.
 
-> Le guide suppose que le code est sur la branche `main`. Le travail actuel est sur `beyond-reda-rebrand` : fusionnez-la dans `main`, ou remplacez `main` par le nom de la branche dans les commandes (`git clone -b beyond-reda-rebrand ...`).
->
 > Si le dépôt GitHub est **privé**, il faudra une *deploy key* sur le VPS (étape 4).
 
 ## 3. Préparer le VPS (une seule fois)
@@ -46,12 +44,12 @@ ssh root@IP_DU_VPS
 Puis sur le VPS :
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bevvee/Iptv/main/deploy/setup-vps.sh -o setup-vps.sh
+curl -fsSL https://raw.githubusercontent.com/chanihatim04-spec/beyondreda/main/deploy/setup-vps.sh -o setup-vps.sh
 # (ou copiez le fichier avec scp si le dépôt est privé)
 bash setup-vps.sh deploy "ssh-ed25519 AAAA...votre clé publique..."
 ```
 
-Le script : met à jour le système, crée l'utilisateur `deploy` (sudo + votre clé SSH), installe Docker, active le pare-feu (22/80/443 seulement), fail2ban et les mises à jour de sécurité automatiques.
+Le script : met à jour le système, crée l'utilisateur `deploy` (groupe docker + votre clé SSH), installe Docker, active le pare-feu (22/80/443 seulement), fail2ban et les mises à jour de sécurité automatiques.
 
 **Dans un AUTRE terminal**, vérifiez que vous entrez bien avec la clé :
 
@@ -59,11 +57,11 @@ Le script : met à jour le système, crée l'utilisateur `deploy` (sudo + votre 
 ssh deploy@IP_DU_VPS
 ```
 
-Seulement si ça marche, désactivez root et les mots de passe :
+Seulement si ça marche, désactivez les connexions par mot de passe (en root, depuis la première session). Root reste accessible **uniquement par clé**, car `deploy` n'a pas de mot de passe pour `sudo` :
 
 ```bash
-sudo sed -i -E 's/^#?PermitRootLogin.*/PermitRootLogin no/; s/^#?PasswordAuthentication.*/PasswordAuthentication no/' /etc/ssh/sshd_config
-sudo sshd -t && sudo systemctl restart ssh
+printf 'PermitRootLogin prohibit-password\nPasswordAuthentication no\nKbdInteractiveAuthentication no\n' > /etc/ssh/sshd_config.d/00-hardening.conf
+sshd -t && systemctl restart ssh
 ```
 
 > Hostinger propose aussi un pare-feu dans hPanel (VPS → Sécurité → Pare-feu) : si vous l'activez, autorisez 22, 80 et 443.
@@ -74,11 +72,11 @@ En tant que `deploy` :
 
 ```bash
 sudo mkdir -p /opt/beyond-reda && sudo chown deploy:deploy /opt/beyond-reda
-git clone https://github.com/bevvee/Iptv.git /opt/beyond-reda
+git clone https://github.com/chanihatim04-spec/beyondreda.git /opt/beyond-reda
 cd /opt/beyond-reda
 ```
 
-Dépôt privé : `ssh-keygen -t ed25519 -f ~/.ssh/github_deploy -N ""`, ajoutez `~/.ssh/github_deploy.pub` dans GitHub → Repo → Settings → Deploy keys (lecture seule), puis clonez avec `git@github.com:bevvee/Iptv.git` (et `GIT_SSH_COMMAND="ssh -i ~/.ssh/github_deploy"`).
+Dépôt privé : `ssh-keygen -t ed25519 -f ~/.ssh/github_deploy -N ""`, ajoutez `~/.ssh/github_deploy.pub` dans GitHub → Repo → Settings → Deploy keys (lecture seule), puis clonez avec `git@github.com:chanihatim04-spec/beyondreda.git` (et `GIT_SSH_COMMAND="ssh -i ~/.ssh/github_deploy"`).
 
 ## 5. Configurer `.env`
 
@@ -90,7 +88,6 @@ nano .env
 À modifier obligatoirement :
 - `APP_URL=https://votre-domaine.com`
 - `DOMAIN=votre-domaine.com` (sans `https://`, sans `www`)
-- `ACME_EMAIL=` votre email (pour Let's Encrypt)
 
 `APP_KEY` est généré automatiquement au premier déploiement. Gardez `APP_DEBUG=false`.
 
