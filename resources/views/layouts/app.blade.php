@@ -4,7 +4,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#ff7900">
-    <link rel="icon" type="image/svg+xml" href="{{ asset('images/beyond-reda-icon.svg') }}">
+    <link rel="icon" type="image/png" sizes="48x48" href="{{ asset('images/favicon-48.png') }}?v=2">
+    <link rel="shortcut icon" href="{{ asset('favicon.ico') }}?v=2">
+    <link rel="apple-touch-icon" href="{{ asset('images/favicon-48.png') }}?v=2">
     <meta name="description" content="@yield('description', 'Beyond Reda — TV en direct, sport, films et séries sur tous vos appareils.')">
     <title>@yield('title', 'Beyond Reda')</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
