@@ -10,5 +10,20 @@ document.addEventListener('DOMContentLoaded',()=>{
 
   const filters=document.querySelector('[data-install-filters]');filters?.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{filters.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b===button));document.querySelectorAll('[data-install-guide]').forEach(guide=>guide.hidden=button.dataset.filter!=='all'&&guide.dataset.installGuide!==button.dataset.filter);document.querySelector('.installation-content')?.scrollIntoView({behavior:'smooth'});}));
 
+  // ---- Meta Pixel events (no-op if the pixel is disabled) ----
+  const track=(ev,params)=>{try{if(typeof window.fbq==='function')window.fbq('track',ev,params||{});}catch(e){}};
+  const cardOrder=card=>{try{const prices=JSON.parse(card.dataset.prices),active=card.querySelector('[data-device].active'),dev=active?active.dataset.device:Object.keys(prices)[0];return{value:Number(prices[dev])||0,devices:Number(dev)||1};}catch(e){return{value:0,devices:1};}};
+  // Pricing page viewed
+  if(location.pathname.replace(/\/+$/,'')==='/abonnement')track('ViewContent',{content_name:'Abonnements',content_category:'Abonnement',currency:'MAD'});
+  // WhatsApp clicks: order buttons = InitiateCheckout, everything else = Contact
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a[href*="wa.me"],a[href*="whatsapp.com"]');if(!a)return;
+    const card=a.closest('[data-pricing-card]');
+    if(a.hasAttribute('data-order-link')&&card){const o=cardOrder(card);track('InitiateCheckout',{content_name:a.dataset.plan||'Abonnement',content_type:'product',num_items:o.devices,value:o.value,currency:'MAD'});return;}
+    let text='';try{text=decodeURIComponent(a.href).toLowerCase();}catch(err){}
+    if(text.includes('commander'))track('InitiateCheckout',{content_name:'Abonnement 12 mois',content_type:'product',currency:'MAD'});
+    else track('Contact');
+  });
+
   const search=document.querySelector('[data-blog-search]');search?.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();let visible=0;document.querySelectorAll('[data-article]').forEach(article=>{const show=article.dataset.article.includes(q);article.hidden=!show;if(show)visible++;});const empty=document.querySelector('[data-empty-state]');if(empty)empty.style.display=visible?'none':'block';});
 });

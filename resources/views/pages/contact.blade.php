@@ -47,6 +47,7 @@
             </div>
             <form class="contact-form" method="post" action="{{ route('contact.submit') }}">@csrf @if (session('success'))
                     <div class="alert success">{{ session('success') }}</div>
+                    @push('scripts')<script>window.fbq && fbq('track', 'Lead');</script>@endpush
                     @endif @if ($errors->any())
                         <div class="alert error"><b>Veuillez vérifier les champs indiqués.</b></div>
                     @endif

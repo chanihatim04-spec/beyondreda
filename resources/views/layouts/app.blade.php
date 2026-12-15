@@ -17,6 +17,7 @@
 
     <link rel="stylesheet" href="{{ asset('css/app.css') }}?v={{ filemtime(public_path('css/app.css')) }}">
     @stack('styles')
+    @include('partials.meta-pixel')
 </head>
 <body class="@yield('body-class')">
     <a class="skip-link" href="#content">Aller au contenu</a>

@@ -36,30 +36,4 @@
         <div class="container"><span>🔒 Paiement sécurisé</span><span>⚡ Sous 5 à 15 minutes</span><span>◈ HD · 4K · UHD</span><span>▣ Tous les
                 appareils</span><span>💬 Support 24/7</span></div>
     </section>
-    <section class="section">
-        <div class="container"><x-section-heading eyebrow="Liste des chaînes Beyond Reda"
-                title="Découvrez l’univers complet des <span>chaînes</span>"
-                text="TV en direct, sport, films, séries, documentaires et chaînes internationales sur tous vos appareils." />
-            <div class="channel-table">
-                <div class="table-head"><b>Type</b><b>Contenu</b><b>Catégorie</b><b>Zone</b></div>
-                @foreach ([['TV', 'Chaînes françaises & européennes', 'Divertissement', '🇫🇷'], ['LIVE', 'TV en direct pour tous les jours', 'TV en direct', '🌍'], ['SPORT', 'Sport, Football, F1 & Plus', 'Sport', '⚽'], ['VOD', 'Films & Séries à la demande', 'Films & Séries', '🎬'], ['TV', 'Documentaires & Connaissances', 'Documentaires', '🌍'], ['TV', 'Enfants & Famille', 'Famille', '👨‍👩‍👧'], ['WORLD', 'Chaînes internationales de 120+ pays', 'International', '🌍']] as $row)
-                    <div>
-                        @foreach ($row as $value)
-                            <span>{{ $value }}</span>
-                        @endforeach
-                    </div>
-                @endforeach
-            </div>
-        </div>
-    </section>
-    <section class="section world-section">
-        <div class="container"><x-section-heading eyebrow="Beyond Reda dans le monde"
-                title="Des chaînes internationales pour <span>chaque spectateur</span>"
-                text="Chaînes françaises et internationales, sport en direct, films et divertissement en haute qualité." /><x-world-grid />
-        </div>
-    </section>
-    <section class="section faq-section">
-        <div class="container narrow"><x-section-heading eyebrow="FAQ Beyond Reda"
-                title="Questions fréquentes <span>sur Beyond Reda</span>" /><x-faq /></div>
-    </section>
 @endsection
