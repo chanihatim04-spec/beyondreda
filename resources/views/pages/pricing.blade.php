@@ -33,8 +33,8 @@
         </div>
     </section>
     <section class="trust-strip light">
-        <div class="container"><span>🔒 Paiement sécurisé</span><span>⚡ Sous 5 à 15 minutes</span><span>📺 35.000+
-                chaînes</span><span>🎬 179.000+ VOD</span><span>💬 Support 24/7</span></div>
+        <div class="container"><span>🔒 Paiement sécurisé</span><span>⚡ Sous 5 à 15 minutes</span><span>◈ HD · 4K · UHD</span><span>▣ Tous les
+                appareils</span><span>💬 Support 24/7</span></div>
     </section>
     <section class="section">
         <div class="container"><x-section-heading eyebrow="Liste des chaînes Beyond Reda"

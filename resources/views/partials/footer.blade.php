@@ -1,7 +1,7 @@
 <footer class="site-footer"> 
     <div class="container footer-grid"> 
         <div> 
-            <a href="{{ route('home') }}" class="brand footer-brand"><img class="brand-logo" src="{{ asset('images/beyond-reda-icon.svg') }}" alt="" width="46" height="46"><span class="brand-name"><span class="brand-beyond">BEYOND</span><span class="brand-reda">REDA</span></span></a> 
+            <a href="{{ route('home') }}" class="brand footer-brand"><img class="brand-logo-full" src="{{ asset('images/beyond-reda-logo-light.png') }}" alt="Beyond Reda" width="978" height="342"></a> 
             <p>Beyond Reda propose des chaînes TV en direct, des films et des séries en qualité HD, Full HD et 4K. Compatible avec les Smart TV, Android TV, Fire Stick, Apple TV et smartphones.</p> 
             <a class="btn btn-primary" href="{{ config('services.beyondreda.whatsapp') }}" target="_blank" rel="noopener">💬 Contact WhatsApp</a> 
             <div class="footer-social"><a href="{{ config('services.beyondreda.instagram') }}" target="_blank" rel="noopener" aria-label="Instagram Beyond Reda"><i class="fab fa-instagram"></i></a><a href="{{ config('services.beyondreda.whatsapp') }}" target="_blank" rel="noopener" aria-label="WhatsApp Beyond Reda"><i class="fab fa-whatsapp"></i></a></div> 

@@ -1,7 +1,7 @@
 <header class="site-header" data-header> 
     <div class="container nav-wrap"> 
         <a href="{{ route('home') }}" class="brand" aria-label="Accueil Beyond Reda"> 
-            <img class="brand-logo" src="{{ asset('images/beyond-reda-icon.svg') }}" alt="" width="46" height="46"><span class="brand-name"><span class="brand-beyond">BEYOND</span><span class="brand-reda">REDA</span></span> 
+            <img class="brand-logo-full" src="{{ asset('images/beyond-reda-logo-light.png') }}" alt="Beyond Reda" width="978" height="342"> 
         </a> 
         <nav class="main-nav" data-nav> 
             <a class="{{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Accueil</a> 
